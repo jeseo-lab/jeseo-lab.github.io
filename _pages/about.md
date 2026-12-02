@@ -11,6 +11,10 @@ I am a first-semester M.S. student in the Department of Library and Information 
 
 My research interests are **Human-AI interaction**, **quantitative analysis**, and **ESG**. I am interested in how people evaluate and rely on information produced by AI systems, and in how quantitative and text-analytic methods can make complex financial and ESG information easier to understand and trust.
 
+News
+======
+* **Nov 2026** — Team LinKross received the **Excellent Project Award** at the 2026 SeSAC AI Talent Festival, hosted by the Seoul Metropolitan Government. ([Project](/portfolio/1-linkross/))
+
 Background
 ======
 Before graduate school, I spent about nine years in finance. At Korea Investment & Securities, I worked on retirement-pension asset management, real-estate investment trusts, and corporate and investment-asset analysis. At the Seoul National University Development Foundation, I supported endowment management and financial reporting.

@@ -1,11 +1,12 @@
 ---
 title: "LinKross"
-excerpt: "A platform that lets early-stage startups without an in-house CTO work with overseas freelance developers, from selection to payment. Team project (5 members), 2026 · My role: UI/UX and freelancer-experience design.<br/><img src='/images/portfolio/linkross-thumb.jpg' alt='LinKross cover slide'>"
+excerpt: "A platform that lets early-stage startups without an in-house CTO work with overseas freelance developers, from selection to payment. 🏆 Excellent Project Award, 2026 SeSAC AI Talent Festival (Seoul Metropolitan Government). Team project (5 members), 2026 · My role: UI/UX and freelancer-experience design.<br/><img src='/images/portfolio/linkross-thumb.jpg' alt='LinKross cover slide'>"
 collection: portfolio
 ---
 
 ![LinKross cover](/images/portfolio/linkross-cover.jpg)
 
+**🏆 Excellent Project Award, 2026 SeSAC AI Talent Festival (Seoul Metropolitan Government), Nov 2026**  
 **Period:** 2026  
 **Team project (5 members)** · SeSAC "AI-Driven Data Project Course for Service Planners/PMs"  
 **My role:** UI/UX and freelancer-experience design  
@@ -45,3 +46,9 @@ My contribution
 * Overall UI refinement and logo design
 
 **Tech stack:** Next.js, TypeScript, Gemini, Supabase (PostgreSQL), GitHub App, Vercel Sandbox, Playwright, Base Sepolia (test-net USDC)
+
+Award
+------
+Team LinKross received the **Excellent Project Award** at the "2026 SeSAC AI Talent Festival" project showcase, hosted by the Seoul Metropolitan Government (November 9, 2026).
+
+<img src="/images/portfolio/linkross-award.jpg" alt="Excellent Project Award certificate from the Seoul Metropolitan Government, Team LinKross" style="max-width:360px; width:100%; border-radius:6px;">
