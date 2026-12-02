@@ -15,6 +15,8 @@ News
 ======
 * **Nov 2026** — Team LinKross received the **Excellent Project Award** at the 2026 SeSAC AI Talent Festival, hosted by the Seoul Metropolitan Government. ([Project](/portfolio/1-linkross/))
 
+  <a href="/portfolio/1-linkross/"><img src="/images/portfolio/linkross-award.jpg" alt="Excellent Project Award certificate, Team LinKross" style="width:160px; margin-top:0.4em; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.15);"></a>
+
 Background
 ======
 Before graduate school, I spent about nine years in finance. At Korea Investment & Securities, I worked on retirement-pension asset management, real-estate investment trusts, and corporate and investment-asset analysis. At the Seoul National University Development Foundation, I supported endowment management and financial reporting.
