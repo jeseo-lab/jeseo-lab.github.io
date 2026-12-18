@@ -41,7 +41,7 @@ Contact
 
 Beyond Research
 ======
-Outside the lab, I love road cycling, especially long autumn rides through the mountains. I also spend a lot of time walking Bamtol (밤톨, "little chestnut"), a mame shiba I adopted from a rescue shelter because I care about protecting abandoned dogs.
+Outside the lab, I love road cycling, especially long autumn rides through the mountains. I also spend a lot of time walking Bamtol (밤톨, "little chestnut"), a mame shiba I adopted from a rescue shelter.
 
 <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:0.5em;">
   <img src="/images/beyond-riding.jpg" alt="Jieun riding a road bike along a tree-lined path" style="flex:1 1 240px; width:100%; min-width:0; border-radius:8px;">
